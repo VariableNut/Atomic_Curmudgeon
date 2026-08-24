@@ -1,0 +1,22 @@
+{
+  "name": "atomic-curmudgeon",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Connect Atomic Curmudgeon to the xAI Grok API and the Cursor Cloud Agents API.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.14"
+  },
+  "bin": {
+    "ac": "./bin/ac.mjs"
+  },
+  "scripts": {
+    "ac": "node --experimental-strip-types --no-warnings src/cli.ts",
+    "test": "node --experimental-strip-types --no-warnings --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "typescript": "^5.8.2"
+  }
+}
